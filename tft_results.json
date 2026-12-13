@@ -1,0 +1,14 @@
+{
+  "days": 7,
+  "observations": 206562,
+  "raw_wape_pct": 32.45546759359977,
+  "recovered_wape_pct": 28.661728523060344,
+  "raw_wpe_pct": -7.285303567252653,
+  "recovered_wpe_pct": 1.159148553850972,
+  "wape_reduction_pp": 3.793739070539427,
+  "relative_wape_reduction_pct": 11.68905996993725,
+  "absolute_bias_reduction_pp": 6.1261550134016804,
+  "days_lower_wape": 7,
+  "vs_table3_wape_pp": -0.598271476939658,
+  "vs_table3_wpe_pp": 0.5891485538509721
+}

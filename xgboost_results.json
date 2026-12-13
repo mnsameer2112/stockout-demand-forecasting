@@ -1,0 +1,45 @@
+{
+  "source": {
+    "dataset": "Dingdong-Inc/FreshRetailNet-50K",
+    "revision": "c374e85975c82816c495acfa904cc55ab14a47d3",
+    "series": 50000,
+    "sampling": "all series"
+  },
+  "config": {
+    "data_dir": "data/full",
+    "run_dir": "runs/full_gpu",
+    "series_limit": null,
+    "device": "cuda",
+    "threads": 8,
+    "reader_memory": "4GB",
+    "rounds": 100,
+    "seed": 42
+  },
+  "train_rows_per_model": 3800000,
+  "forecast_rows": 350000,
+  "scored_rows": 206562,
+  "forecast_dates": [
+    "2024-06-26",
+    "2024-06-27",
+    "2024-06-28",
+    "2024-06-29",
+    "2024-06-30",
+    "2024-07-01",
+    "2024-07-02"
+  ],
+  "device_used": "cuda:0",
+  "scores": {
+    "last_week": {
+      "wape_percent": 38.909002668571326,
+      "wpe_percent": -0.7676655543999691
+    },
+    "raw": {
+      "wape_percent": 33.62920650848556,
+      "wpe_percent": -2.0025831735045334
+    },
+    "recovered": {
+      "wape_percent": 34.11665033430988,
+      "wpe_percent": 8.961966140920502
+    }
+  }
+}

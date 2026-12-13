@@ -1,0 +1,10 @@
+{
+  "data_dir": "data/laptop",
+  "run_dir": "runs/laptop",
+  "series_limit": 128,
+  "device": "cpu",
+  "threads": 2,
+  "reader_memory": "384MB",
+  "rounds": 100,
+  "seed": 42
+}

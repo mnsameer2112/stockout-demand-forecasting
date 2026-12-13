@@ -1,0 +1,14 @@
+data/
+runs/
+.env*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+*.ckpt
+*.pt
+*.ubj
+*.log
+store_0_product_38.csv
+*.parquet
+!*_res_last_epoch.parquet

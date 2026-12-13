@@ -1,0 +1,10 @@
+{
+  "data_dir": "data/full",
+  "run_dir": "runs/full_gpu",
+  "series_limit": null,
+  "device": "cuda",
+  "threads": 8,
+  "reader_memory": "4GB",
+  "rounds": 100,
+  "seed": 42
+}
